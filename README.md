@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=240&section=header&text=Atharv%20Pawar&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Developer%20%7C%20Problem%20Solver%20%7C%20Builder&descSize=20&descAlignY=62" width="100%" alt="header" />
+<img src="assets/header.svg" width="100%" alt="Atharv Pawar - Developer, Problem Solver, Builder" />
 
 <a href="https://github.com/Atharv005-A">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=720&lines=Learning+by+building.+Building+by+solving.;BCA+Graduate+%E2%86%92+MCA+Student;Full-Stack+%7C+AI+%7C+Databases;Hackathon+winner+%F0%9F%8F%86;Learn+%E2%86%92+Build+%E2%86%92+Break+%E2%86%92+Debug+%E2%86%92+Repeat" alt="typing" />
@@ -244,6 +244,26 @@ Currently focused on becoming a stronger **full-stack developer** while explorin
 <img src="https://ghchart.rshah.org/36BCF7/Atharv005-A" alt="contribution chart" width="95%" />
 
 </div>
+
+---
+
+## 🏙️ Year in Code
+
+<div align="center">
+  <img src="assets/city.svg" width="100%" alt="3D city of my contributions over the last 12 months" />
+</div>
+
+<sub>Every building is a day. Taller and warmer colours mean more contributions. Rebuilt every morning.</sub>
+
+---
+
+## 🐟 Fish Tank
+
+<div align="center">
+  <img src="assets/fish.svg" width="100%" alt="A fish that eats only my empty days" />
+</div>
+
+<sub>Khaali din = fish food. Commit wale din bach jaate hain. 🐠</sub>
 
 ---
 
