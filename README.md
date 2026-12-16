@@ -78,6 +78,91 @@ I believe the best way to learn technology is simple:
 
 ## 🚀 Projects
 
+### 🎓 AlmaLink — Alumni Management & Engagement Platform
+
+> Centralized alumni verification, event matchmaking, contribution scoring, and annual recognition platform built for **MES Institute of Management & Career Courses (IMCC), Pune**. Replaces manual alumni spreadsheets with one role-based system.
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=ts,react,vite,tailwind,express,prisma,postgres,supabase&perline=8" alt="AlmaLink stack" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" />
+<img src="https://img.shields.io/badge/TanStack%20Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" />
+<img src="https://img.shields.io/badge/Brevo%20API-0B996E?style=flat-square" />
+<img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" />
+<img src="https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white" />
+<img src="https://img.shields.io/badge/Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=black" />
+
+<br/><br/>
+
+| 🧩 Prisma Models | 📄 React Pages | 🔌 API Route Modules | 🧪 Vitest Suites | ✅ Unit Tests | 👥 RBAC Roles |
+|:--:|:--:|:--:|:--:|:--:|:--:|
+| **15** | **27** | **11** | **21** | **142** | **4** |
+
+</div>
+
+**Key architecture & contributions**
+
+- 🧱 **Type-safe PERN monorepo** (`client/`, `server/`, `shared/`): a shared `@almalink/shared` package holds Zod schemas, RBAC role enums (`SUPER_ADMIN`, `COLLEGE_ADMIN`, `CELL_COORDINATOR`, `ALUMNI`), DTO contracts and institutional academic-year helpers.
+- 🎯 **Smart tag matchmaking & event lifecycle:** cell-scoped events (`DRAFT → PUBLISHED → ONGOING → COMPLETED`), skill-tag intersection scoring to rank alumni, duplicate-invite prevention, RSVP tracking and one-click reminders.
+- 🏅 **Contribution points engine & dual sign-off:** an immutable participation ledger, configurable scoring rubric, persisted high-point threshold, and a College Admin approval queue so unverified high-point entries cannot skew rankings.
+- ✉️ **Transactional emails via Brevo:** HTML-escaped notifications for verification results, event invitations, published-event broadcasts and RSVP reminders, with a safe dev simulation fallback.
+- 🔐 **Security, accessibility & testing:** coordinator cell-isolation and alumnus RSVP-ownership guards, mobile card fallbacks under 768px, shimmer skeleton loaders, accessible tables and modals, verified by Vitest, ESLint and Prettier.
+
+<details>
+<summary><b>🏗️ Tech stack (PERN + Supabase)</b></summary>
+
+<br/>
+
+| Layer | Technology | Details |
+| :-- | :-- | :-- |
+| **Database** | Supabase (PostgreSQL) | pgBouncer pooling for the app, direct connection for migrations |
+| **ORM** | Prisma | Type-safe models, relations and transactions |
+| **Backend** | Express.js (TypeScript) | REST APIs, JWT auth with RBAC, Brevo email client |
+| **Frontend** | React 18 + Vite (TypeScript) | React Router v6, TanStack Query, React Hook Form + Zod |
+| **UI** | Tailwind CSS + shadcn/ui | Accessible design system, Work Sans typography |
+| **Storage** | Supabase Storage | Event evidence uploads and award certificate PDFs |
+| **Runtime** | Node.js (LTS v20+) | Server and tooling |
+
+</details>
+
+<details>
+<summary><b>👥 The 8 modules</b></summary>
+
+<br/>
+
+| # | Module | What it does |
+| :--: | :-- | :-- |
+| 1 | **Auth & Onboarding** | Registration with institutional reference IDs, JWT auth, password reset, staff invitations |
+| 2 | **Alumni Verification & Portal** | Review queue (`PENDING`, `CHANGES_REQUESTED`, `VERIFIED`, `REJECTED`, `INACTIVE`), alumni dashboard, notifications |
+| 3 | **Activity & Event Lifecycle** | Cell-scoped events, seeded categories, publish broadcasts by email and in-app |
+| 4 | **Smart Matchmaking & Invitations** | Tag-intersection scoring, bulk invites, RSVP and reminders |
+| 5 | **College Cells & Staff Directory** | Engagement cells, coordinator and admin invitations |
+| 6 | **Attendance, Ledger & Dual Sign-Off** | Attendance, evidence URLs, scoring rubric, admin approval queue |
+| 7 | **Leaderboard & Annual Awards** | Academic-year leaderboard, nominations, blind voting, printable certificate |
+| 8 | **Analytics, Exports & Governance** | CSV/Excel reports, immutable audit log, notification feed |
+
+</details>
+
+<details>
+<summary><b>📁 Repository structure</b></summary>
+
+```text
+AlmaLink/
+├── client/    # React 18 + Vite frontend (SPA)
+├── server/    # Express.js + Prisma backend API
+├── shared/    # Shared TypeScript enums, types and Zod schemas
+└── README.md
+```
+
+</details>
+
+<br/>
+
+### More projects
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -96,10 +181,6 @@ I believe the best way to learn technology is simple:
       <i>Technology with a purpose — turning complaints into actionable insights.</i>
     </td>
     <td width="50%" valign="top">
-      <h3>🏠 RentHub</h3>
-      <p>A web-based <b>house/property rental management system</b> built to simplify property discovery and rental-related processes.</p>
-      <img src="https://skillicons.dev/icons?i=php,mysql,html,css,js" alt="renthub stack" />
-      <br/><br/>
       <h3>📚 EaseAttend</h3>
       <p>A smart attendance concept using <b>Bluetooth Low Energy (BLE)</b> to automate attendance and reduce manual work.</p>
       <i>Exploring how automation can make everyday systems simpler.</i>
