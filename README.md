@@ -1,6 +1,23 @@
-# 👋 Hey, I'm Atharv Pawar
+<div align="center">
 
-### 💻 Developer | Problem Solver | Builder
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=240&section=header&text=Atharv%20Pawar&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Developer%20%7C%20Problem%20Solver%20%7C%20Builder&descSize=20&descAlignY=62" width="100%" alt="header" />
+
+<a href="https://github.com/Atharv005-A">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=720&lines=Learning+by+building.+Building+by+solving.;BCA+Graduate+%E2%86%92+MCA+Student;Full-Stack+%7C+AI+%7C+Databases;Hackathon+winner+%F0%9F%8F%86;Learn+%E2%86%92+Build+%E2%86%92+Break+%E2%86%92+Debug+%E2%86%92+Repeat" alt="typing" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=Atharv005-A&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="views" />
+<img src="https://img.shields.io/github/followers/Atharv005-A?label=Followers&style=for-the-badge&logo=github&color=24292e" alt="followers" />
+<img src="https://img.shields.io/github/stars/Atharv005-A?label=Stars&style=for-the-badge&logo=github&color=e3b341" alt="stars" />
+<img src="https://img.shields.io/github/created-at/Atharv005-A?label=On%20GitHub%20Since&style=for-the-badge&logo=github&color=2ea043" alt="since" />
+
+</div>
+
+---
+
+## 👋 Hey, I'm Atharv Pawar
 
 > **Learning by building. Building by solving.**
 
@@ -8,120 +25,176 @@ I'm a **BCA graduate and MCA student** who enjoys turning ideas into practical s
 
 I believe the best way to learn technology is simple:
 
+<div align="center">
+
 **Learn → Build → Break → Debug → Improve → Repeat. 🚀**
+
+</div>
 
 ---
 
 ## 🧑‍💻 About Me
 
-🎓 BCA Graduate → Currently pursuing **MCA**
-
-💡 Interested in **Software Development & Artificial Intelligence**
-
-🌐 Building **web applications and full-stack projects**
-
-🧠 Exploring how AI can solve real-world problems
-
-🏆 Participating in **hackathons, project competitions & technical events**
-
-🌱 Constantly learning new technologies and improving my development skills
+- 🎓 BCA Graduate → Currently pursuing **MCA**
+- 💡 Interested in **Software Development & Artificial Intelligence**
+- 🌐 Building **web applications and full-stack projects**
+- 🧠 Exploring how AI can solve real-world problems
+- 🏆 Participating in **hackathons, project competitions & technical events**
+- 🌱 Constantly learning new technologies and improving my development skills
 
 ---
 
 ## ⚡ Tech Stack
 
-### Languages
+<div align="center">
 
-`Java` `Python` `C++` `JavaScript` `SQL`
+**Languages**
 
-### Web Development
+<img src="https://skillicons.dev/icons?i=java,python,cpp,js,ts,php&perline=6" alt="languages" />
 
-`HTML` `CSS` `JavaScript` `React` `TypeScript` `Tailwind CSS`
+**Web Development**
 
-### Databases
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,nodejs&perline=5" alt="web" />
 
-`MySQL` `PostgreSQL` `MongoDB` `Supabase`
+**Databases**
 
-### Technologies & Tools
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,supabase&perline=4" alt="databases" />
 
-`Git` `GitHub` `REST APIs` `AI Integration` `OCR` `Computer Vision` `NLP` `VS Code`
+**Tools & Technologies**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux&perline=5" alt="tools" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge" />
+<img src="https://img.shields.io/badge/AI%20Integration-8A2BE2?style=for-the-badge" />
+<img src="https://img.shields.io/badge/OCR-F57C00?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Computer%20Vision-1976D2?style=for-the-badge" />
+<img src="https://img.shields.io/badge/NLP-D81B60?style=for-the-badge" />
+
+</div>
 
 ---
 
 ## 🚀 Projects
 
-### 🏙️ Civic-Eye AI
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏙️ Civic-Eye AI</h3>
+      <p>An <b>AI-powered civic complaint management platform</b> connecting citizens, authorities, and field workers.</p>
+      <ul>
+        <li>📍 Geo-tagged complaints</li>
+        <li>📸 Citizen evidence &amp; image analysis</li>
+        <li>🤖 AI-powered complaint analysis</li>
+        <li>👷 Worker assignment</li>
+        <li>📊 Complaint &amp; resolution tracking</li>
+        <li>🗺️ Map-based visualization</li>
+        <li>🧠 Predictive analysis</li>
+        <li>⭐ Public Trust Score</li>
+      </ul>
+      <i>Technology with a purpose — turning complaints into actionable insights.</i>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏠 RentHub</h3>
+      <p>A web-based <b>house/property rental management system</b> built to simplify property discovery and rental-related processes.</p>
+      <img src="https://skillicons.dev/icons?i=php,mysql,html,css,js" alt="renthub stack" />
+      <br/><br/>
+      <h3>📚 EaseAttend</h3>
+      <p>A smart attendance concept using <b>Bluetooth Low Energy (BLE)</b> to automate attendance and reduce manual work.</p>
+      <i>Exploring how automation can make everyday systems simpler.</i>
+    </td>
+  </tr>
+</table>
 
-An **AI-powered civic complaint management platform** designed to connect citizens, authorities, and field workers.
-
-**Highlights:**
-
-* 📍 Geo-tagged complaints
-* 📸 Citizen evidence & image analysis
-* 🤖 AI-powered complaint analysis
-* 👷 Worker assignment
-* 📊 Complaint & resolution tracking
-* 🗺️ Map-based visualization
-* 🧠 Predictive analysis
-* ⭐ Public Trust Score
-
-> **Technology with a purpose — turning complaints into actionable insights.**
-
----
-
-### 🏠 RentHub
-
-A web-based **house/property rental management system** built to simplify property discovery and rental-related processes.
-
-**Focus:**
-`PHP` `MySQL` `HTML` `CSS` `JavaScript`
-
----
-
-### 📚 EaseAttend
-
-A smart attendance concept using **Bluetooth Low Energy (BLE)** to automate attendance and reduce manual work.
-
-> Exploring how automation can make everyday systems simpler.
+<!-- Add repo links when ready, for example:
+<a href="https://github.com/Atharv005-A/REPO-NAME"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Atharv005-A&repo=REPO-NAME&theme=tokyonight&hide_border=true" /></a>
+-->
 
 ---
 
 ## 🏆 Achievements
 
-🥇 **1st Prize** — State-Level IT-VISION 2026 Project Presentation
+<div align="center">
 
-🥇 **1st Prize** — College E-Biz Quiz
+| 🏅 | Achievement |
+|:--:|:--|
+| 🥇 | **1st Prize** — State-Level IT-VISION 2026 Project Presentation |
+| 🥇 | **1st Prize** — College E-Biz Quiz |
+| 🏆 | **Winner** — Future Forge Hackathon |
+| 💡 | Participated in multiple **hackathons and technical competitions** |
 
-🏆 **Winner** — Future Forge Hackathon
-
-💡 Participated in multiple **hackathons and technical competitions**
+</div>
 
 ---
 
 ## 🧠 Currently Exploring
 
+<div align="center">
+
 ```text
-Artificial Intelligence     ███████████████████
-Full-Stack Development      ██████████████████
+Artificial Intelligence     ███████████████████░
+Full-Stack Development      ██████████████████░░
 Problem Solving             ████████████████████
-Database Systems             ████████████████
-System Design                ███████████████
-Open Source                  █████████████
+Database Systems            ████████████████░░░░
+System Design               ███████████████░░░░░
+Open Source                 █████████████░░░░░░░
 ```
+
+</div>
 
 Currently focused on becoming a stronger **full-stack developer** while exploring the practical use of **AI in software applications**.
 
+---
 
+## 📊 GitHub Stats (live)
 
- 💭 My Philosophy
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Atharv005-A&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atharv005-A&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Atharv005-A&theme=tokyonight&hide_border=true" alt="streak" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Atharv005-A&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" width="95%" />
+
+</div>
+
+---
+
+## 🏅 Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Atharv005-A&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" alt="trophies" />
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Atharv005-A/Atharv005-A/output/github-contribution-grid-snake-dark.svg" alt="contribution snake" />
+</div>
+
+---
+
+## 💭 My Philosophy
 
 > **Don't just collect technologies. Build something with them.**
 
 Every project is an opportunity to learn something new — whether it's understanding a framework, designing a database, integrating an API, debugging a difficult problem, or figuring out why something suddenly stopped working. 😄
 
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="quote" />
+</div>
 
+---
 
- 📈 GitHub
+## 📈 GitHub
 
 This profile is a collection of my:
 
@@ -129,23 +202,35 @@ This profile is a collection of my:
 
 I'm continuously working on improving my skills and building better things.
 
+---
 
-
- 🤝 Let's Connect
+## 🤝 Let's Connect
 
 I'm always open to:
 
-💡 Interesting ideas
-🤖 AI & software projects
-🏆 Hackathons
-🤝 Collaborations
-🌱 Learning opportunities
-🚀 Building something useful
+- 💡 Interesting ideas
+- 🤖 AI & software projects
+- 🏆 Hackathons
+- 🤝 Collaborations
+- 🌱 Learning opportunities
+- 🚀 Building something useful
 
----
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Atharv005--A-181717?style=for-the-badge&logo=github)](https://github.com/Atharv005-A)
+<!-- Add yours, then remove the comment markers:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-ID)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL)
+-->
+
+<br/>
 
 ⭐ Thanks for visiting my profile!
 
 ```text
 Code. Create. Learn. Repeat. 🚀
 ```
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=110&section=footer" width="100%" alt="footer" />
+
+</div>
